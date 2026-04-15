@@ -1,0 +1,2 @@
+# -A-Theory-of-Cosmic-Origin-and-Evolution-Based-on-the-Micro-Separator-Cosmological-Model-Hypothesis-
+Taking "discrete spacetime units (micro-separators)" as the core construction foundation, the micro-separator cosmic model breaks through the limitations of traditional singularity cosmology. Starting from the underlying microcosmic units  仙泺微隔子宇宙模型以“离散时空单元（微隔子）”为核心构建基础，突破传统奇点宇宙学的局限，从微观底层单元出发，系统阐释宇宙的起源、早期演化、大尺度结构形成及未来命运。
